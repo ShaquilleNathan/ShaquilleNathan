@@ -12,8 +12,8 @@
 </p>
 
 ## 💫 About Me:
-🔭 I’m currently working on **'Nothanate', my productivity app project using React Native**  
-🌱 I’m currently learning **Python frameworks and React Native app development**  
+🔭 I’m currently working on my personal web portofolio and focusing on my career development
+🌱 I’m currently learning **React Native app development and strengthen my knowledge in backend + database development**  
 💬 Ask me about **Python, React Native**  
 📫 How to reach me: **shaquillenathankalevi@gmail.com**  
 📄 [Know about my experiences](https://www.linkedin.com/in/shaquille-nathan-kalevi-b4ab80342?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
